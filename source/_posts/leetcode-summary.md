@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-03 15:21:45
+updated: 2026-12-04 16:17:24
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -2211,7 +2211,7 @@ var countTriplets = function (arr) {
 ![alt text](../img/LeetCode/image-25.png)
 ![alt text](../img/LeetCode/image-26.png)
 
-**实在是太难搞懂了，期待二刷！**
+20261204二刷，二刷时已经能看懂题解，但是自己写还是写不出来。而且本题因为“影分身”的存在，非常容易写错。
 
 ## 1.15 KMP算法
 
