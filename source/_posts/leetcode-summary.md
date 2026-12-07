@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-06 21:40:41
+updated: 2026-12-07 17:01:44
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -1882,6 +1882,50 @@ print(chr(65))    # 'A'
 print(chr(97))    # 'a'
 ```
 
+## 0.20 Python 元组 tuple
+
+https://www.runoob.com/python3/python3-tuple.html
+
+元组是不可变的。那为什么明明有了list，还需要引入tuple呢，其实这个可以查查网络。在这里，我们需要知道一点就是将元组结合list来实现堆化，这样的写法在算法竞赛中是十分常见的，举例：
+
+```python
+import heapq
+
+h = []
+heapq.heappush(h, (2, 3, 10))
+heapq.heappush(h, (1, 5, 1))
+heapq.heappush(h, (1, 2, 99))
+
+while h:
+    print(heapq.heappop(h))
+```
+
+Python 的 `heapq` 在比较元组 `(i, j, k)` 的时候，就是**按顺序依次比较**：
+
+1. 先比第一个元素 `i`；
+2. 如果 `i` 相等，再比较第二个 `j`；
+3. 如果 `j` 也相等，再比较第三个 `k`。
+
+`heapq` 是小根堆，堆顶是最小的那个元组。
+
+此外，你用list也是可以实现类似的，例如：
+
+```python
+import heapq
+h = []
+heapq.heappush(h, [2, 3, 10])
+heapq.heappush(h, [1, 5, 1])
+heapq.heappush(h, [1, 2, 99])
+
+while h:
+    print(heapq.heappop(h))
+```
+
+但是竞赛里**更推荐元组**，有两点区别：
+
+1. **语义上**：元组不可变，用来存 “一个状态 / 优先级 + 附属信息” 更合适；列表是可变对象，本意是用来修改的。
+2. **坑点**：如果你后续不小心修改了堆里面的 list 元素，堆的结构不会自动更新，堆会乱掉；元组不能改，天然规避这个问题。
+
 # 1. 哈希表与字符串、数组、双指针、滑动窗口、前缀和、差分
 
 ## 1.1 滑动窗口
@@ -2471,6 +2515,8 @@ var maxPalindromesAfterOperations = function (words) {
 这两道题的启示是，在建立新链表的时候，需要创建一个**哨兵**节点，这个节点指向新链表的头结点。这样子，我们就可以在不知道新链表头结点的情况下，方便地返回新链表。
 
 同时，链表的题目需要反复用到curr、prev等指针，循环条件往往是这些指针非空，在内存改接的时候需要经常注意是否访问到了不合法的内存，以免报错。
+
+关于LeetCode23这个题，20261207二刷，由于是hard难度所以还是不太会。我没有想到可以用堆来加速的方式，还是需要继续练习。
 
 ## 2.4 前后指针（LeetCode 19）
 
