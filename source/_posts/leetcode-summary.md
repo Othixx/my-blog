@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-07 17:01:44
+updated: 2026-12-08 16:04:34
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -2518,7 +2518,11 @@ var maxPalindromesAfterOperations = function (words) {
 
 关于LeetCode23这个题，20261207二刷，由于是hard难度所以还是不太会。我没有想到可以用堆来加速的方式，还是需要继续练习。
 
+LeetCode 21在20261208二刷时已经可以独立解决。
+
 ## 2.4 前后指针（LeetCode 19）
+
+这道题在20261208二刷，还是想不到一次遍历的方法。我感觉非常的巧妙。办法是，设置两个指针（left和right），让右边的right指针先移动n步，然后左右指针一起右移至right指针指向链表末尾。这是左指针的下一个位置就是我们要删除的节点。
 
 ## 2.5 双向链表+哈希表 LeetCode 146 LRU缓存
 
