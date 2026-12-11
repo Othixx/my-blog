@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-08 16:04:34
+updated: 2026-12-11 20:15:20
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -2527,6 +2527,12 @@ LeetCode 21在20261208二刷时已经可以独立解决。
 ## 2.5 双向链表+哈希表 LeetCode 146 LRU缓存
 
 这个题非常好。难度大，要在短时间内解出就必须多练。它同时是vue keep-alive组件中的核心算法。2024.7.31首刷。
+
+这个题20261211二刷时仍未解决，是经典的双向链表面试题。大厂非常经常会考。
+
+请注意下面图片中的解法，我们如果双向链表的入口只有一个头节点，那么在初始化链表的时候，dummy节点的next和prev都需要先指向自己。
+
+![alt text](../img/LeetCode/image-185.png)
 
 ## 2.6 前缀树 LeetCode 208
 
