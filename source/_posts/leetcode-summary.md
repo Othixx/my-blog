@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-12 16:05:50
+updated: 2026-12-13 22:18:58
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -1856,6 +1856,22 @@ outer()
 1. 只读取外层变量，不用写 `nonlocal`；
 2. 如果要**修改外层函数里的变量**（赋值、+= 这类），不加 `nonlocal` 会被当成内部局部变量，直接报错；
 
+另外，在力扣题里面，我们很多时候都是在一个class Solution里面去写方法。这样写题，往往还会用到`self`参数：
+
+```python
+class A:
+    def func(self):
+        # 这里的 self 是实例
+        def inner1():
+            print(self.x)   # ✅ 可以，闭包捕获外层的 self
+            def inner2():
+                print(self.y) # ✅ 多层依然可以访问
+            inner2()
+        inner1()
+```
+
+请注意，我们在里面嵌套的函数中，一般不用再写self这个参数了。
+
 ## 0.18 Python 三目运算符
 
 ```python
@@ -2556,6 +2572,8 @@ LeetCode 21在20261208二刷时已经可以独立解决。
 ## 3.1 LeetCode 543 二叉树的直径
 
 20240805首刷。直接写思路：从上往下遍历。当前结点的直径 = 左子树链长 + 右子树链长 + 2，当前节点链长 = max(左子树链长，右子树链长) + 1。
+
+本题在20261213三刷时，已经解决。
 
 # 4 图
 
