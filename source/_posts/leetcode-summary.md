@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-13 22:18:58
+updated: 2026-12-15 17:49:46
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -1942,6 +1942,16 @@ while h:
 1. **语义上**：元组不可变，用来存 “一个状态 / 优先级 + 附属信息” 更合适；列表是可变对象，本意是用来修改的。
 2. **坑点**：如果你后续不小心修改了堆里面的 list 元素，堆的结构不会自动更新，堆会乱掉；元组不能改，天然规避这个问题。
 
+## 0.21 Python 初始化长度为n的列表
+
+我们有必要学习一下这种写法：
+
+```python
+n = 5
+lst = [None] * n
+# 结果：[None, None, None, None, None]
+```
+
 # 1. 哈希表与字符串、数组、双指针、滑动窗口、前缀和、差分
 
 ## 1.1 滑动窗口
@@ -2590,6 +2600,11 @@ vector<vector<int>> edges;
 在Leetcode 207中，还用到了对于`vector`的`resize()`函数。通过该函数可以初始化（重置）邻接点的个数，方便图的建立。
 
 ## 4.2 LeetCode 207 课程表拓扑排序
+
+![alt text](../img/LeetCode/image-188.png)
+![alt text](../img/LeetCode/image-189.png)
+
+本题是一个图论题，20261215二刷还是不会，需要进一步学习。
 
 ## 4.3 LeetCode 743 网络延迟时间 单源最短路 Dijkstra 算法
 
