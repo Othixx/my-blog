@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-15 17:49:46
+updated: 2026-12-18 17:17:13
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -2980,6 +2980,8 @@ int binarySearch(vector<int>& nums, int target) {
 **至于变式，主要喜欢在left right还有mid上面做文章，喜欢+1-1，或者考你错误的二分解法，为什么不可以此类。**
 
 ### 5.1.1 LeetCode 34 题带来的启示
+
+本题在20261218三刷时，已经解决。
 
 **二分查找，本质上需要牢记区间的定义！区间内的数（下标）都是还未确定与 target 的大小关系的，有的是 < target，有的是 ≥ target；区间外的数（下标）都是确定与 target 的大小关系的。**
 
