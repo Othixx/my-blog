@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-18 17:17:13
+updated: 2026-12-19 22:58:06
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -3020,6 +3020,8 @@ let lowerBound = function (nums, target) {
 ### 5.1.2 LeetCode 108
 
 这个题可以直接使用二分查找的思想。mid作为根节点，然后左右分别递归建立树即可。**感觉得把这题背下来。没遇到过可能想不出来。** 20250612二刷。
+
+20261219三刷时已解决。
 
 ### 5.1.3 LeetCode 2439 最小化数组中的最大值 二分答案
 
