@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-21 21:30:01
+updated: 2026-12-23 19:16:03
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -3096,6 +3096,8 @@ var lowestCommonAncestor = function (root, p, q) {
   return left ?? right
 }
 ```
+
+20261223三刷了，我认为上面的解法有些反直觉，可以再学习。我个人已经可以使用直觉上的两个list的解法做出来。
 
 ## 平衡二叉树（AVL树）
 
