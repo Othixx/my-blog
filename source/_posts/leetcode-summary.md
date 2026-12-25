@@ -1,7 +1,7 @@
 ---
 title: LeetCode 刷题汇总笔记
 date: 2024-07-15 10:00:00
-updated: 2026-12-24 16:32:45
+updated: 2026-12-25 18:25:49
 tags: [LeetCode,算法,刷题笔记]
 categories: 算法刷题
 description: Othixx的算法指南
@@ -3160,6 +3160,8 @@ long long ans = 0;    // 存储答案
 **注意：堆排很常见也很重要，很重要，很重要，务必掌握。** 本题采用建立大顶堆的方法。这题十分经典。
 
 但是实际上，这个题我在20261026二刷的时候发现，官方给的两个题解其实都不满足复杂度要求，至于怎么做还有待后续思考，建堆还是远远不够的。
+
+这道题在20261225三刷，本次使用了O(n)的快速选择算法，但是该算法我认为难以想到，建议在面试前直接背诵。我们直接去看灵神的解法即可：https://leetcode.cn/problems/kth-largest-element-in-an-array/solutions/3799769/on-kuai-su-xuan-ze-suan-fa-pythonjavaccg-lh7c/
 
 ## 6.3 Leetcode 295 数据流中的中位数
 
